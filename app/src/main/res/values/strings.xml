@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">App_GitHub_User</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="username">Dhidii</string>
+    <string name="id_text">User - 67845</string>
+    <string name="placeholder">Search...</string>
+    <string name="search">Search</string>
+    <string name="setting">Setting</string>
+    <string name="favorite">Favorite</string>
+    <string name="name">Name</string>
+    <string name="count">Jumlah</string>
+    <string name="followers">Followers</string>
+    <string name="following">Following</string>
+    <string name="repository">Repository</string>
+    <string name="location">Lokasi</string>
+    <string name="company">\@MyCompany</string>
+    <string name="foto_profil_pengguna">Foto profil pengguna</string>
+    <string name="tab_followers">FOLLOWERS</string>
+    <string name="tab_following">FOLLOWING</string>
+    <string name="foto_profil">Foto profil</string>
+    <string name="id">ID</string>
+    <string name="information">No %s</string>
+    <string name="light_theme">Light Theme</string>
+    <string name="dark_theme">Dark Theme</string>
+    <string name="see_favorite">See favorite</string>
+    <string name="undo">Undo</string>
+    <string name="is_deleted_from_fav">is deleted from favorite</string>
+    <string name="is_added_to_fav">is added to favorite</string>
+</resources>

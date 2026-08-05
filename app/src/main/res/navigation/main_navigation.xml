@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_navigation"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.app_github_user.fragment.SplashFragment"
+        android:label="fragment_splash"
+        tools:layout="@layout/fragment_splash" >
+        <action
+            android:id="@+id/action_splashFragment_to_homeActivity"
+            app:destination="@id/homeActivity" />
+    </fragment>
+
+    <activity
+        android:id="@+id/homeActivity"
+        android:name="com.example.app_github_user.activity.HomeActivity"
+        android:label="activity_home"
+        tools:layout="@layout/activity_home" />
+    <action
+        android:id="@+id/action_global_to_detailUserActivity"
+        app:destination="@id/detailUserActivity" />
+
+    <activity
+        android:id="@+id/detailUserActivity"
+        android:name="com.example.app_github_user.activity.DetailUserActivity"
+        android:label="activity_detail_user"
+        tools:layout="@layout/activity_detail_user" >
+        <argument
+            android:name="user_data"
+            app:argType="com.example.app_github_user.data.User" />
+    </activity>
+
+    <fragment
+        android:id="@+id/relationsFragment"
+        android:name="com.example.app_github_user.fragment.RelationsFragment"
+        android:label="fragment_relations"
+        tools:layout="@layout/fragment_relations" >
+        <action
+            android:id="@+id/action_relationsFragment_to_detailUserActivity"
+            app:destination="@id/detailUserActivity" />
+    </fragment>
+
+</navigation>

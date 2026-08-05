@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:layout_constraintHorizontal_chainStyle="spread"
+    android:paddingBottom="6dp">
+
+    <TextView
+        android:id="@+id/fols_num"
+        android:text="@string/count"
+        android:layout_marginTop="7dp"
+        style="@style/NormalDetailText.Bold.NumberCount"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/fol_num" />
+
+    <TextView
+        android:id="@+id/followers"
+        android:text="@string/followers"
+        style="@style/NormalDetailText.Torquise"
+        app:layout_constraintTop_toBottomOf="@id/fols_num"
+        app:layout_constraintStart_toStartOf="@id/fols_num"
+        app:layout_constraintEnd_toEndOf="@id/fols_num" />
+
+    <TextView
+        android:id="@+id/fol_num"
+        android:text="@string/count"
+        android:layout_marginTop="7dp"
+        style="@style/NormalDetailText.Bold.NumberCount"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/following"
+        android:text="@string/following"
+        style="@style/NormalDetailText.Torquise"
+        app:layout_constraintTop_toBottomOf="@id/fol_num"
+        app:layout_constraintStart_toStartOf="@id/fol_num"
+        app:layout_constraintEnd_toEndOf="@id/fol_num" />
+
+    <TextView
+        android:id="@+id/repo_num"
+        android:text="@string/count"
+        android:layout_marginTop="7dp"
+        style="@style/NormalDetailText.Bold.NumberCount"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@id/fol_num"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/repository"
+        android:text="@string/repository"
+        style="@style/NormalDetailText.Torquise"
+        app:layout_constraintTop_toBottomOf="@id/repo_num"
+        app:layout_constraintStart_toStartOf="@id/repo_num"
+        app:layout_constraintEnd_toEndOf="@id/repo_num" />
+
+    <ImageView
+        android:id="@+id/maps"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/map_marker"
+        android:layout_marginTop="2dp"
+        app:layout_constraintEnd_toStartOf="@id/location"
+        app:layout_constraintTop_toTopOf="@id/location"
+        app:layout_constraintBottom_toBottomOf="@id/location" />
+
+    <TextView
+        android:id="@+id/location"
+        android:text="@string/location"
+        style="@style/NormalDetailText"
+        android:layout_gravity="center"
+        android:layout_marginTop="7dp"
+        app:layout_constraintTop_toBottomOf="@id/following"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/company"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/company"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        style="@style/NormalDetailText"
+        app:layout_constraintTop_toBottomOf="@id/location"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
